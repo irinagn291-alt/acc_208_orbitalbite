@@ -1,0 +1,521 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1969C757FDFEB2200367763C /* OrbitGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 198D44D854E4E66BA9324530 /* OrbitGate.swift */; };
+		1CC6B365811B773689EA6034 /* WishConstellationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29F9949B3BE741636D4B1D44 /* WishConstellationView.swift */; };
+		26FADFABE5AD28603134147C /* OrbitalBiteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6FBA4A932B20C9EE4B1FCA6 /* OrbitalBiteApp.swift */; };
+		316DBFE1FDEE1C1AD495FB29 /* RadarSearchDeck.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F22A74475E88CDA9AFFCDD /* RadarSearchDeck.swift */; };
+		320E7C42A618665F6366FC80 /* OrbitChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB1B1256EED189D0E92C2588 /* OrbitChrome.swift */; };
+		46F6A135611EE17997CEBDD9 /* AssignBurnDeck.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D293B5B313206A7135494E /* AssignBurnDeck.swift */; };
+		52E763AD9833D1B0584F13A2 /* SolStamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FC0B99D38ECAF570FAA1A6B /* SolStamp.swift */; };
+		752CCD4FB9A4AA0208D62000 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 5B7E8DD1C7C7A732BABF4617 /* PrivacyInfo.xcprivacy */; };
+		830B42B9C664194DE07AF1CA /* CalorieOrbitDeck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 579F4B722926310BF4453E87 /* CalorieOrbitDeck.swift */; };
+		86D5A9B273BC6B0BDF50397C /* CosmicPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = A57F40EFECCD819485E86501 /* CosmicPalette.swift */; };
+		8893657BC4BB16E9404D2780 /* BeamCaptureDeck.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA81208E90BA08AC68C09A34 /* BeamCaptureDeck.swift */; };
+		8F3B17658C5941250B06172A /* SignalModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57A1DC179A99B2842783DECB /* SignalModels.swift */; };
+		957FDD69FEDA916DA2AE9EDB /* BeamCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97DD3B5B86710ED0E67A54F8 /* BeamCamera.swift */; };
+		BAEBCC8129CFE0796B42D602 /* WorldFuelRelay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5884DC8BB8DA47BBCDC797A2 /* WorldFuelRelay.swift */; };
+		D5B47E0A5DE60457FB69AA4A /* MassTargetsDeck.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6813A83E66A2C840E8FCBF3 /* MassTargetsDeck.swift */; };
+		D703D82ACFDCBA047E209586 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0DE9266314DC5D32128A8DE0 /* Assets.xcassets */; };
+		EE11C0F1600001C0DEF00002 /* OrbitWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE11C0F1600001C0DEF00001 /* OrbitWire.swift */; };
+		EE11DE1E6A7EF001C0DE0002 /* OrbitLaunch.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE11DE1E6A7EF001C0DE0001 /* OrbitLaunch.swift */; };
+		EE11EA7EC0F16001C0DE0002 /* OrbitBeacon.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE11EA7EC0F16001C0DE0001 /* OrbitBeacon.swift */; };
+		EE11F0A0E0001C0DEF00001 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = EE11A1A00F1E0001C0DE0002 /* Alamofire */; };
+		F54A7E2827F8C8DA2F24BFA6 /* DriftOnboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674C4B2728C4CCBBD20F06E0 /* DriftOnboarding.swift */; };
+		F6CA2A6BF365F131244A2259 /* HorizonCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 490FD8B4D73D7295F5F6C4FF /* HorizonCalendarView.swift */; };
+		F77E0AF761FE68B270ACA732 /* ConsumedTelemetryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 007AA7D48291EC11057EEC27 /* ConsumedTelemetryView.swift */; };
+		F98017F57FC21DD089E3DC42 /* FuelDossierView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C21DDAFD044F6C121824B50D /* FuelDossierView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		007AA7D48291EC11057EEC27 /* ConsumedTelemetryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConsumedTelemetryView.swift; sourceTree = "<group>"; };
+		070727779E60E3753D177A1F /* OrbitalBite.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OrbitalBite.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0DE9266314DC5D32128A8DE0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		198D44D854E4E66BA9324530 /* OrbitGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitGate.swift; sourceTree = "<group>"; };
+		29F9949B3BE741636D4B1D44 /* WishConstellationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishConstellationView.swift; sourceTree = "<group>"; };
+		3FC0B99D38ECAF570FAA1A6B /* SolStamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolStamp.swift; sourceTree = "<group>"; };
+		490FD8B4D73D7295F5F6C4FF /* HorizonCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HorizonCalendarView.swift; sourceTree = "<group>"; };
+		579F4B722926310BF4453E87 /* CalorieOrbitDeck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalorieOrbitDeck.swift; sourceTree = "<group>"; };
+		57A1DC179A99B2842783DECB /* SignalModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalModels.swift; sourceTree = "<group>"; };
+		5884DC8BB8DA47BBCDC797A2 /* WorldFuelRelay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldFuelRelay.swift; sourceTree = "<group>"; };
+		5B7E8DD1C7C7A732BABF4617 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		674C4B2728C4CCBBD20F06E0 /* DriftOnboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriftOnboarding.swift; sourceTree = "<group>"; };
+		97DD3B5B86710ED0E67A54F8 /* BeamCamera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeamCamera.swift; sourceTree = "<group>"; };
+		A3F22A74475E88CDA9AFFCDD /* RadarSearchDeck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarSearchDeck.swift; sourceTree = "<group>"; };
+		A57F40EFECCD819485E86501 /* CosmicPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmicPalette.swift; sourceTree = "<group>"; };
+		AB1B1256EED189D0E92C2588 /* OrbitChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitChrome.swift; sourceTree = "<group>"; };
+		C21DDAFD044F6C121824B50D /* FuelDossierView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuelDossierView.swift; sourceTree = "<group>"; };
+		D0D293B5B313206A7135494E /* AssignBurnDeck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssignBurnDeck.swift; sourceTree = "<group>"; };
+		EE11C0F1600001C0DEF00001 /* OrbitWire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitWire.swift; sourceTree = "<group>"; };
+		EE11DE1E6A7EF001C0DE0001 /* OrbitLaunch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitLaunch.swift; sourceTree = "<group>"; };
+		EE11EA7EC0F16001C0DE0001 /* OrbitBeacon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitBeacon.swift; sourceTree = "<group>"; };
+		F6813A83E66A2C840E8FCBF3 /* MassTargetsDeck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MassTargetsDeck.swift; sourceTree = "<group>"; };
+		F6FBA4A932B20C9EE4B1FCA6 /* OrbitalBiteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalBiteApp.swift; sourceTree = "<group>"; };
+		FA81208E90BA08AC68C09A34 /* BeamCaptureDeck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeamCaptureDeck.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EE11F0A0E0001C0DEF00002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE11F0A0E0001C0DEF00001 /* Alamofire in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2AC0E96C95A543AC15971557 = {
+			isa = PBXGroup;
+			children = (
+				D5707B707A1C1FC4924448EA /* OrbitalBite */,
+				BAEA8C97690B6B33358C63FF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		36BED25B6D968EBF8BE7912B /* ConsumedLog */ = {
+			isa = PBXGroup;
+			children = (
+				007AA7D48291EC11057EEC27 /* ConsumedTelemetryView.swift */,
+			);
+			path = ConsumedLog;
+			sourceTree = "<group>";
+		};
+		4A3592E485D76B580EF6F340 /* CalorieOrbit */ = {
+			isa = PBXGroup;
+			children = (
+				579F4B722926310BF4453E87 /* CalorieOrbitDeck.swift */,
+			);
+			path = CalorieOrbit;
+			sourceTree = "<group>";
+		};
+		5C049482BB7CC2897BCDA16A /* FutureWindows */ = {
+			isa = PBXGroup;
+			children = (
+				490FD8B4D73D7295F5F6C4FF /* HorizonCalendarView.swift */,
+			);
+			path = FutureWindows;
+			sourceTree = "<group>";
+		};
+		5CDAE5FFF1B8F7F4DE16CC4F /* Relay */ = {
+			isa = PBXGroup;
+			children = (
+				5884DC8BB8DA47BBCDC797A2 /* WorldFuelRelay.swift */,
+			);
+			path = Relay;
+			sourceTree = "<group>";
+		};
+		8280BA5B4171C4A1879ACA21 /* WishVault */ = {
+			isa = PBXGroup;
+			children = (
+				29F9949B3BE741636D4B1D44 /* WishConstellationView.swift */,
+			);
+			path = WishVault;
+			sourceTree = "<group>";
+		};
+		988652111D23AC4FA91C5E4D /* LaunchSequence */ = {
+			isa = PBXGroup;
+			children = (
+				674C4B2728C4CCBBD20F06E0 /* DriftOnboarding.swift */,
+			);
+			path = LaunchSequence;
+			sourceTree = "<group>";
+		};
+		AE25D934EC2690A9AC9EF69E /* CatalogRadar */ = {
+			isa = PBXGroup;
+			children = (
+				D0D293B5B313206A7135494E /* AssignBurnDeck.swift */,
+				C21DDAFD044F6C121824B50D /* FuelDossierView.swift */,
+				A3F22A74475E88CDA9AFFCDD /* RadarSearchDeck.swift */,
+			);
+			path = CatalogRadar;
+			sourceTree = "<group>";
+		};
+		BAEA8C97690B6B33358C63FF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				070727779E60E3753D177A1F /* OrbitalBite.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C45AA1423C4F838ED0C47BB3 /* MassTargets */ = {
+			isa = PBXGroup;
+			children = (
+				F6813A83E66A2C840E8FCBF3 /* MassTargetsDeck.swift */,
+			);
+			path = MassTargets;
+			sourceTree = "<group>";
+		};
+		D5707B707A1C1FC4924448EA /* OrbitalBite */ = {
+			isa = PBXGroup;
+			children = (
+				0DE9266314DC5D32128A8DE0 /* Assets.xcassets */,
+				A57F40EFECCD819485E86501 /* CosmicPalette.swift */,
+				F6FBA4A932B20C9EE4B1FCA6 /* OrbitalBiteApp.swift */,
+				EE11DE1E6A7EF001C0DE0001 /* OrbitLaunch.swift */,
+				EE11C0F1600001C0DEF00001 /* OrbitWire.swift */,
+				EE11EA7EC0F16001C0DE0001 /* OrbitBeacon.swift */,
+				AB1B1256EED189D0E92C2588 /* OrbitChrome.swift */,
+				198D44D854E4E66BA9324530 /* OrbitGate.swift */,
+				5B7E8DD1C7C7A732BABF4617 /* PrivacyInfo.xcprivacy */,
+				57A1DC179A99B2842783DECB /* SignalModels.swift */,
+				3FC0B99D38ECAF570FAA1A6B /* SolStamp.swift */,
+				4A3592E485D76B580EF6F340 /* CalorieOrbit */,
+				AE25D934EC2690A9AC9EF69E /* CatalogRadar */,
+				36BED25B6D968EBF8BE7912B /* ConsumedLog */,
+				5C049482BB7CC2897BCDA16A /* FutureWindows */,
+				988652111D23AC4FA91C5E4D /* LaunchSequence */,
+				C45AA1423C4F838ED0C47BB3 /* MassTargets */,
+				DB09D6EF8F110E8AE7D8EE57 /* Optics */,
+				5CDAE5FFF1B8F7F4DE16CC4F /* Relay */,
+				8280BA5B4171C4A1879ACA21 /* WishVault */,
+			);
+			path = OrbitalBite;
+			sourceTree = "<group>";
+		};
+		DB09D6EF8F110E8AE7D8EE57 /* Optics */ = {
+			isa = PBXGroup;
+			children = (
+				97DD3B5B86710ED0E67A54F8 /* BeamCamera.swift */,
+				FA81208E90BA08AC68C09A34 /* BeamCaptureDeck.swift */,
+			);
+			path = Optics;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		833E988D962D5BFE1C2C17AC /* OrbitalBite */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D3C9245953FE1E0D63996FA /* Build configuration list for PBXNativeTarget "OrbitalBite" */;
+			buildPhases = (
+				24C4A76C6217196D18DDA3D0 /* Sources */,
+				EE11F0A0E0001C0DEF00002 /* Frameworks */,
+				4D530F4BC2362593D99B958C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OrbitalBite;
+			packageProductDependencies = (
+				EE11A1A00F1E0001C0DE0002 /* Alamofire */,
+			);
+			productName = OrbitalBite;
+			productReference = 070727779E60E3753D177A1F /* OrbitalBite.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B542D6F744A67C4BEB4435C2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					833E988D962D5BFE1C2C17AC = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = BD69581F9D463BC8D06D0AC5 /* Build configuration list for PBXProject "OrbitalBite" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2AC0E96C95A543AC15971557;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EE11A1A00F1E0001C0DE0001 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BAEA8C97690B6B33358C63FF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				833E988D962D5BFE1C2C17AC /* OrbitalBite */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4D530F4BC2362593D99B958C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D703D82ACFDCBA047E209586 /* Assets.xcassets in Resources */,
+				752CCD4FB9A4AA0208D62000 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		24C4A76C6217196D18DDA3D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE11DE1E6A7EF001C0DE0002 /* OrbitLaunch.swift in Sources */,
+				EE11C0F1600001C0DEF00002 /* OrbitWire.swift in Sources */,
+				EE11EA7EC0F16001C0DE0002 /* OrbitBeacon.swift in Sources */,
+				46F6A135611EE17997CEBDD9 /* AssignBurnDeck.swift in Sources */,
+				957FDD69FEDA916DA2AE9EDB /* BeamCamera.swift in Sources */,
+				8893657BC4BB16E9404D2780 /* BeamCaptureDeck.swift in Sources */,
+				830B42B9C664194DE07AF1CA /* CalorieOrbitDeck.swift in Sources */,
+				F77E0AF761FE68B270ACA732 /* ConsumedTelemetryView.swift in Sources */,
+				86D5A9B273BC6B0BDF50397C /* CosmicPalette.swift in Sources */,
+				F54A7E2827F8C8DA2F24BFA6 /* DriftOnboarding.swift in Sources */,
+				F98017F57FC21DD089E3DC42 /* FuelDossierView.swift in Sources */,
+				F6CA2A6BF365F131244A2259 /* HorizonCalendarView.swift in Sources */,
+				D5B47E0A5DE60457FB69AA4A /* MassTargetsDeck.swift in Sources */,
+				320E7C42A618665F6366FC80 /* OrbitChrome.swift in Sources */,
+				1969C757FDFEB2200367763C /* OrbitGate.swift in Sources */,
+				26FADFABE5AD28603134147C /* OrbitalBiteApp.swift in Sources */,
+				316DBFE1FDEE1C1AD495FB29 /* RadarSearchDeck.swift in Sources */,
+				8F3B17658C5941250B06172A /* SignalModels.swift in Sources */,
+				52E763AD9833D1B0584F13A2 /* SolStamp.swift in Sources */,
+				1CC6B365811B773689EA6034 /* WishConstellationView.swift in Sources */,
+				BAEBCC8129CFE0796B42D602 /* WorldFuelRelay.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		68D6191C37C641DD493E645F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = OrbitalBite;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "OrbitalBite uses the camera to lock packaged food barcodes into nutrition telemetry.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orbitalbite.fueltrack;
+				PRODUCT_NAME = OrbitalBite;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		712F15CA966A51D91545ECBE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = OrbitalBite;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "OrbitalBite uses the camera to lock packaged food barcodes into nutrition telemetry.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orbitalbite.fueltrack;
+				PRODUCT_NAME = OrbitalBite;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C849086484CB772494A587F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		E869EC2D7BBF60445679AA68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D3C9245953FE1E0D63996FA /* Build configuration list for PBXNativeTarget "OrbitalBite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				712F15CA966A51D91545ECBE /* Debug */,
+				68D6191C37C641DD493E645F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BD69581F9D463BC8D06D0AC5 /* Build configuration list for PBXProject "OrbitalBite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E869EC2D7BBF60445679AA68 /* Debug */,
+				C849086484CB772494A587F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		EE11A1A00F1E0001C0DE0001 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/wrandecima-bit/Alamofire";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EE11A1A00F1E0001C0DE0002 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EE11A1A00F1E0001C0DE0001 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B542D6F744A67C4BEB4435C2 /* Project object */;
+}
